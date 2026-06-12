@@ -1,0 +1,42 @@
+# Build outputs
+bin/
+obj/
+publish/
+release/
+*.exe
+*.dll
+*.pdb
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+python-embed/
+python-3.11.9-embed-amd64.zip
+
+# .NET
+.vs/
+bin/
+obj/
+*.user
+*.suo
+*.DotSettings.user
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Runtime generated
+cookies.json
+output/
+font_cache/
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
